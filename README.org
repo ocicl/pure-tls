@@ -4,6 +4,6 @@ Pure Common Lisp TLS 1.3 implementation
 
 |---------+---------------------------------------------|
 | source  | git:https://github.com/atgreen/pure-tls.git |
-| commit  | a760d97                                     |
+| commit  | 0c23273                                     |
 | systems | pure-tls                                    |
 |---------+---------------------------------------------|
